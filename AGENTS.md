@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Sumel landing page
+- Single-page landing; each section is its own component in src/components/sections/ — keeps sections independent.
+- All company data, store info, external URLs, brands live in src/config/site.ts — never hard-code them in components.
+- No backend/Supabase/auth/e-commerce: brief scopes this to a static landing with configurable external links.
+- Motion is CSS-only (keyframes + Reveal IntersectionObserver) with prefers-reduced-motion overrides in styles.css — avoids a motion dependency.
